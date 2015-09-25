@@ -1,1 +1,2 @@
 - [ ] research if you can create new projects on github from an .app
+- [ ] implement folder syncing. only sync part of a git repo (idea needs research)
