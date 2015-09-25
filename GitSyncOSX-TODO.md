@@ -1,2 +1,4 @@
 - [ ] research if you can create new projects on github from an .app
 - [ ] implement folder syncing. only sync part of a git repo (idea needs research)
+- [ ] investigate the idea that you subscribe to a repo and optionally brocast to a repo. simpler for people to wrap their head around the concept of subscribing and broadcasting, also makes up nice illustration icons
+- [ ] transfere osx todos from the applescript gitsync
