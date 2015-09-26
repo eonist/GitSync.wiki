@@ -6,4 +6,4 @@
 - [ ] read, store and access xml data in swift
 - [ ] employ regexp to check for http prefix (do simple research and make an util for this)
 - [ ] add data to a multi dim accociative array
-- [ ] add 
+- [ ] add the posibility to add empty folders to a project (.gitkeep)
