@@ -1,9 +1,9 @@
-- [ ] research if you can create new projects on github from an .app
+- [x] research if you can create new projects on github from an .app
 - [ ] implement folder syncing. only sync part of a git repo (idea needs research)
 - [ ] investigate the idea that you subscribe to a repo and optionally brocast to a repo. simpler for people to wrap their head around the concept of subscribing and broadcasting, also makes up nice illustration icons
 - [ ] transfere osx todos from the applescript gitsync
 - [ ] http://gitsync.io is free to be registered
-- [ ] read, store and access xml data in swift
+- [x] read, store and access xml data in swift
 - [ ] employ regexp to check for http prefix (do simple research and make an util for this)
-- [ ] add data to a multi dim accociative array
+- [x] add data to a multi dim accociative array
 - [ ] add the posibility to add empty folders to a project (.gitkeep) via the project prefs win
