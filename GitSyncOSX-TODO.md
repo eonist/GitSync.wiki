@@ -7,3 +7,4 @@
 - [ ] Use regexp to check for http prefix (do simple research and make an util for this)
 - [x] Add data to a multi dim accociative array
 - [ ] Add the posibility to add empty folders to a project (.gitkeep) via the project prefs win
+- [ ] When migrating GitSync to an native app, implement libgit2, this way you won't he required to instal git on the computer. 
