@@ -8,3 +8,5 @@
  - [ ] Get iPad pro in Nov and do icon doodles in Paper [here](https://github.com/eonist/GitSync/issues/16) 
  - [ ] OSX icon in illustrator, OSX app header in paper (do more doodles first)
  - [ ] Research how the hassle.app gets the observer class to listen to changes in folders and their subsequent subfolders (this is imp concerning the osx app)
+  - [ ] **Make the logo in your doodles**
+ - [ ] **Make the website based on the SQLiteEdit project**
