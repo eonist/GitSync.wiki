@@ -11,3 +11,4 @@
 - [ ] Make the logo in your doodles
 - [ ] Make the website based on the SQLiteEdit project
 - [ ] Dont forget about the icloud conflict resolve printscreen
+- [ ] Create a version for the taskbar icon (same basic arrow vector as DockIcon)
