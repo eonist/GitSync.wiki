@@ -4,6 +4,6 @@ Contemplate including a twitter connection to GitSync (Eonist completed 112 Comm
 
 Implement folder syncing. only sync part of a git repo (idea needs research)
 
-Investigate the idea that you **Subscribe** to a repo and optionally **Brodcast** to a repo. simpler for people to wrap their head around the concept of subscribing and broadcasting, also makes up nice illustration icons
+Investigate the idea that you **Subscribe** to a repo and optionally **Brodcast** to a repo. simpler for people to wrap their head around the concept of subscribing and broadcasting, also makes up nice illustration icons and maybe use words like: **Transmit** and **Receive**
 
 Add the posibility to add empty folders to a project (.gitkeep) via the project prefs win
