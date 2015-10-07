@@ -12,3 +12,5 @@
 - [ ] Make the website based on the SQLiteEdit project
 - [ ] Dont forget about the icloud conflict resolve printscreen
 - [ ] Create a version for the taskbar icon (same basic arrow vector as DockIcon)
+- [ ] Host a website here: https://pages.github.com use the sqlite edit project to do it
+- [ ] Figure out how to localhost with: OSX El capitan
