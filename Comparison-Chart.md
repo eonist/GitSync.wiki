@@ -20,6 +20,7 @@ Live writing | X |   |  | 
 Incremental history | X |   |  | 
 PDF support* |  | X | X | X
 Image support* |  | X | X  | X
+100% Open Source | x | | |
 
 
 \*Pictures and pdfs contain data structures that are not suitable for version control systems. But it will work.  
