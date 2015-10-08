@@ -19,6 +19,7 @@ Local network | X |   | X | X
 Live writing | X |   |  | 
 Incremental history | X |   |  | 
 Open Source | X | | |
+Backdoor free | X | | |
 PDF support* |  | X | X | X
 Image support* |  | X | X  | X
 
