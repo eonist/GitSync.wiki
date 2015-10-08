@@ -3,7 +3,7 @@ Feature  | GitSync | Evernote | MacJournal | BitSync
 Price | Free | 29$/yr | 59$ | 39$
 Auto syncs devices | X | X |  | 
 Cloud storage | 5GB w/ iCloud | unlimted |  | 
-Monthly bandwidth | unlimited | 1GB/month | unlimited |
+Monthly bandwidth | unlimited | 1GB/month | unlimited | unlimted
 Folder structure | X | X | X | X
 IOS support | X | X | X | X
 OSX support | X | X | X | X
