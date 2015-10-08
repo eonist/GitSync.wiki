@@ -16,7 +16,7 @@ Git support | X |   |  | 
 Team collaboration | X |   | X | X
 Private server | X |  | X | X
 Local network | X |   | X | X
-Live updates | X |   |  | 
+Live writing | X |   |  | 
 Incremental history | X |   |  | 
 Open Source | X | | |
 Community audited | X | | |
