@@ -18,9 +18,9 @@ Private server | X |  | X | X
 Local network | X |   | X | X
 Live writing | X |   |  | 
 Incremental history | X |   |  | 
+Open Source | X | | |
 PDF support* |  | X | X | X
 Image support* |  | X | X  | X
-Open Source | X | | |
 
 
 \*Pictures and pdfs contain data structures that are not suitable for version control systems. But it will work.  
