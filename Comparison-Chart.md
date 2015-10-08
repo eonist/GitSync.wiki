@@ -27,3 +27,5 @@ Image support* |  | X | X  | X
 \*\*\*A mac is required when syncing data across devices. Is not required to be on 24/7.  
 
 The free version of BitSync is limited to 10 active folders so its practically useless
+
+The free version of Evernote is limited to 60MB per month. And a whole slew of other limitations that makes it unpractical to use. 
