@@ -9,3 +9,5 @@ Add the posibility to add empty folders to a project (.gitkeep) via the project 
 Add a semi artificial inteligence engine named suggested commit message or SCM which returns commit messages based on the context of the commit
 
 Try to install a git server on an Raspberry Pi, then use GitSync with it. Ultimate local network collaboration tool for coders,designers and project managers?
+
+An option in the project panel, prefer remote versions. Greate for ipads!
