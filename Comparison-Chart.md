@@ -32,3 +32,5 @@ Image support* |  | X | X  | X
 The free version of BitSync is limited to 10 active folders so its practically useless
 
 The free version of Evernote is limited to 60MB per month. And a whole slew of other limitations that makes it unpractical to use. 
+
+SyncThing should be mentioned. It has no IOS app though so for me its a no go.  [SyncThing](https://syncthing.net) 
