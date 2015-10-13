@@ -1,6 +1,6 @@
-1. Write on your iPhone and have the same text propagate to all your macs and Github
-2. Write on your ipad and have the same text propagate instantly to all your devices and Github/bitbucket
-3. Code on your mac and have it instantly propagate to all your devices and Github/bitbucket
+1. **Write on your iPhone** and have the same text propagate to all your macs and Github
+2. **Write on your ipad** and have the same text propagate instantly to all your devices and Github/bitbucket
+3. **Write on your mac** and have it instantly propagate to all your devices and Github/bitbucket
 4. Automatically have all your favorite Github projects be updated to all devices
 5. Sync folder to folder to folder on the same machine, great for utility libraries you have in many projects
 6. Manage todo lists in markdown (requires Textastic app)
