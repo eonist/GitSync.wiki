@@ -1,0 +1,1 @@
+- code on your iphone and have the same code propegate 
