@@ -6,5 +6,5 @@
 6. **Live manage todo lists** in markdown (requires Textastic app)
 7. **Manage wiki entries** in markdown (requires Textastic app)
 8. **Manage websites in markdown** (requires Textastic app)
-9. **Work in teams**, resolve merge conflicts through a simple selection list: use yours, use theirs or use ours
+9. **Work in teams**, resolve merge conflicts through a simple selection list: "Use yours", "Use theirs" or "Use ours"
 10. **Create meaningful commit histories** through dedicated branches
