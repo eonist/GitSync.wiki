@@ -1,4 +1,6 @@
 - code on your iphone and have the same code propegate to all your macs andgithub
 - code on your ipad and have the same code propegate instantly to all your devices and github/bitbucket
 - code on your mac and have it instantly propegate to all your devices and github/bitbucket
-= automatically have all your favorite github projects be updated 
+= automatically have all your favorite github projects be updated to all devices
+- sync folder to folder to folder on the same maschine, great for utility libraries you have in many projects
+- 
