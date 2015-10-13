@@ -7,4 +7,4 @@
 - manage wiki entries in markdown (requires Textastic app)
 - manage websites in markdown (requires Textastic app)
 - work in teams,  resolve merge conflicts through use mine, yours or ours dialogs similar to iCloud
-- 
+- create meaningfull commit histories through development branches
