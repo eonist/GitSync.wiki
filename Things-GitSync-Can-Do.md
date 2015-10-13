@@ -1,10 +1,10 @@
-- code on your iphone and have the same code propegate to all your macs andgithub
-- code on your ipad and have the same code propegate instantly to all your devices and github/bitbucket
-- code on your mac and have it instantly propegate to all your devices and github/bitbucket
-= automatically have all your favorite github projects be updated to all devices
-- sync folder to folder to folder on the same maschine, great for utility libraries you have in many projects
-- manage todo lists in markdown (requires Textastic app)
-- manage wiki entries in markdown (requires Textastic app)
-- manage websites in markdown (requires Textastic app)
-- work in teams,  resolve merge conflicts through use mine, yours or ours dialogs similar to iCloud
-- create meaningfull commit histories through development branches
+- Write on your iPhone and have the same text propagate to all your macs and Github
+- Write on your ipad and have the same text propagate instantly to all your devices and Github/bitbucket
+- Code on your mac and have it instantly propagate to all your devices and Github/bitbucket
+- Automatically have all your favorite Github projects be updated to all devices
+- Sync folder to folder to folder on the same machine, great for utility libraries you have in many projects
+- Manage todo lists in markdown (requires Textastic app)
+- Manage wiki entries in markdown (requires Textastic app)
+- Manage websites in markdown (requires Textastic app)
+- Work in teams,  resolve merge conflicts through use mine, yours or ours dialogs similar to iCloud
+- Create meaningful commit histories through dedicated branches
