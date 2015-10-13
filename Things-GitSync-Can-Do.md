@@ -3,4 +3,6 @@
 - code on your mac and have it instantly propegate to all your devices and github/bitbucket
 = automatically have all your favorite github projects be updated to all devices
 - sync folder to folder to folder on the same maschine, great for utility libraries you have in many projects
-- 
+- manage todo lists in markdown (requires Textastic app)
+- manage wiki entries in markdown (requires Textastic app)
+- manage websites in markdown (requires Textastic app)
