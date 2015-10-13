@@ -6,13 +6,13 @@
 - [ ] Transfere osx todos from the applescript gitsync
 - [ ] http://gitsync.io is free to be registered
 - [ ] Get iPad pro in Nov and do icon doodles in Paper [here](https://github.com/eonist/GitSync/issues/16) 
-- [ ] OSX icon in illustrator, OSX app header in paper (do more doodles first)
+- [x] OSX icon in illustrator, OSX app header in paper (do more doodles first)
 - [ ] Research how the hassle.app gets the observer class to listen to changes in folders and their subsequent subfolders (this is imp concerning the osx app)
-- [ ] Make the logo in your doodles
+- [x] Make the logo in your doodles
 - [ ] Make the website based on the SQLiteEdit project
 - [ ] Dont forget about the icloud conflict resolve printscreen
 - [ ] Create a version for the taskbar icon (same basic arrow vector as DockIcon)
 - [ ] Host a website here: https://pages.github.com use the sqlite edit project to do it
-- [ ] Figure out how to localhost with: OSX El capitan
+- [x] Figure out how to localhost with: OSX El capitan
 - [ ] reg and download evernote, to check out the competition
-- [ ] write a list of what you can do with gitsync 
+- [x] write a list of what you can do with gitsync 
