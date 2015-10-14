@@ -15,4 +15,6 @@
 - [ ] Host a website here: https://pages.github.com use the sqlite edit project to do it
 - [x] Figure out how to localhost with: OSX El capitan
 - [ ] reg and download evernote, to check out the competition
-- [x] write a list of what you can do with gitsync 
+- [x] write a list of what you can do with gitsync today
+- [ ] write a list of what you can do with gitsync tomorrow
+- [ ] write a list of what gitsync enables you todo
