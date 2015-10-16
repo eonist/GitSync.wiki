@@ -4,7 +4,7 @@
 
 3. **Write on your mac** and have it instantly sync to all your devices and Github/bitbucket
 
-4. **Automatically download** all your favorite Github projects and let them sync all devices
+4. **Automatically download** all your favorite Github projects and let them sync to all devices
 
 5. **Sync folder to folder** on the same machine, great for utility libraries you have scattered across many projects
 
