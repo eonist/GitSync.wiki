@@ -18,3 +18,4 @@
 - [x] write a list of what you can do with gitsync today
 - [ ] write a list of what you can do with gitsync tomorrow
 - [ ] write a list of what gitsync enables you todo
+- [ ] Try to add an external lin ref to a playground for easier testing
