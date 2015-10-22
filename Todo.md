@@ -1,21 +1,39 @@
-- [x] Research if you can create new projects on github from an .app
-- [x] Read, store and access xml data in swift
-- [x] Use regexp to check for http prefix (do simple research and make an util for this)
-- [x] Add data to a multi dim accociative array
-- [ ] When migrating GitSync to an native app, implement libgit2, this way you won't he required to instal git on the computer. 
-- [ ] Transfere osx todos from the applescript gitsync
-- [ ] http://gitsync.io is free to be registered
-- [ ] ~~Get iPad pro~~Adonit dash ~~in Nov~~Now and do icon doodles in Paper [here](https://github.com/eonist/GitSync/issues/16) 
-- [x] OSX icon in illustrator, OSX app header in paper (do more doodles first)
-- [ ] Research how the hassle.app gets the observer class to listen to changes in folders and their subsequent subfolders (this is imp concerning the osx app)
-- [x] Make the logo in your doodles
-- [ ] Make the website based on the SQLiteEdit project
-- [ ] Dont forget about the icloud conflict resolve printscreen
-- [ ] Create a version for the taskbar icon (same basic arrow vector as DockIcon)
-- [ ] Host a website here: https://pages.github.com use the sqlite edit project to do it
-- [x] Figure out how to localhost with: OSX El capitan
-- [ ] reg and download evernote, to check out the competition
-- [x] write a list of what you can do with gitsync today
-- [ ] write a list of what you can do with gitsync tomorrow
-- [ ] write a list of what gitsync enables you todo
-- [ ] Try to add an external lin ref to a playground for easier testing
+	
+ 
+	- [ ] try to add and remove items from the Table:
+		- [ ] try to get the index of current selected row / column
+		- [ ] try to get data from current seleted row / column
+		- [ ] try to add data to current selected row
+		- [ ] try to add data to row 2 col id: branch
+		- [ ] add data from repo xml to the table
+		- [ ] this change of cell should be reflected in the xml on "enter text session complete"  
+		- [ ] table changes should be reflected in the repo.xml on app exit
+		- [ ] try to figure out how not to load the default appdelegate win
+	- [ ] Make the info window
+		- [ ] Populate it with Name,remote-repo_url,local-repo-path,branch-name,active-toggleButton - keychain-name
+		- [ ] On window exit, save data to the tableview of the main window
+	- [ ] Make the prefrence window for the app: 
+		- [ ] Interval-text field 60 sec etc
+- [ ] Generalities	
+  	- [ ] When migrating GitSync to an native app, implement libgit2, this way you won't he required to instal git on the computer. 
+	- [ ] Transfere osx todos from the applescript gitsync
+	- [ ] http://gitsync.io is free to be registered
+	- [ ] Get iPad pro in Nov and do icon doodles in Paper [here](https://github.com/eonist/GitSync/issues/16) 
+	- [ ] Research how the hassle.app gets the observer class to listen to changes in folders and their subsequent subfolders (this is imp concerning the osx app)
+	- [ ] Make the website based on the SQLiteEdit project
+	- [ ] Dont forget about the icloud conflict resolve printscreen
+	- [ ] Create a version for the taskbar icon (same basic arrow vector as DockIcon)
+	- [ ] Host a website here: https://pages.github.com use the sqlite edit project to do it
+	- [ ] reg and download evernote, to check out the competition
+	- [ ] write a list of what you can do with gitsync tomorrow
+	- [ ] write a list of what gitsync enables you todo
+	- [ ] Try to add an external lin ref to a playground for easier testing
+	- [x] Research if you can create new projects on github from an .app
+	- [x] Read, store and access xml data in swift
+	- [x] Use regexp to check for http prefix (do simple research and make an util for this)
+	- [x] Add data to a multi dim accociative array
+	- [x] OSX icon in illustrator, OSX app header in paper (do more doodles first)
+	- [x] Make the logo in your doodles
+	- [x] Figure out how to localhost with: OSX El capitan
+	- [x] write a list of what you can do with gitsync today
+	
