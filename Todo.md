@@ -1,20 +1,18 @@
-	
- 
-	- [ ] try to add and remove items from the Table:
-		- [ ] try to get the index of current selected row / column
-		- [ ] try to get data from current seleted row / column
-		- [ ] try to add data to current selected row
-		- [ ] try to add data to row 2 col id: branch
-		- [ ] add data from repo xml to the table
-		- [ ] this change of cell should be reflected in the xml on "enter text session complete"  
-		- [ ] table changes should be reflected in the repo.xml on app exit
-		- [ ] try to figure out how not to load the default appdelegate win
-	- [ ] Make the info window
-		- [ ] Populate it with Name,remote-repo_url,local-repo-path,branch-name,active-toggleButton - keychain-name
-		- [ ] On window exit, save data to the tableview of the main window
-	- [ ] Make the prefrence window for the app: 
-		- [ ] Interval-text field 60 sec etc
-- [ ] Generalities	
+- [ ] **Table testing:**:
+	- [ ] try to get the index of current selected row / column
+	- [ ] try to get data from current seleted row / column
+	- [ ] try to add data to current selected row
+	- [ ] try to add data to row 2 col id: branch
+	- [ ] add data from repo xml to the table
+	- [ ] this change of cell should be reflected in the xml on "enter text session complete"  
+	- [ ] table changes should be reflected in the repo.xml on app exit
+	- [ ] try to figure out how not to load the default appdelegate win
+- [ ] **Make the info window:**
+	- [ ] Populate it with Name,remote-repo_url,local-repo-path,branch-name,active-toggleButton - keychain-name
+	- [ ] On window exit, save data to the tableview of the main window
+- [ ] **Make the prefrence window for the app:**
+	- [ ] Interval-text field 60 sec etc
+- [ ] **Generalities:**	
   	- [ ] When migrating GitSync to an native app, implement libgit2, this way you won't he required to instal git on the computer. 
 	- [ ] Transfere osx todos from the applescript gitsync
 	- [ ] http://gitsync.io is free to be registered
