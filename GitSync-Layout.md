@@ -11,3 +11,5 @@ Info win (Early sketch)
 Main win (Early sketch):  
 
 ![img](https://www.dropbox.com/s/4myt6xvvmuy5cdj/file%2022-08-15%2011%2022%2028.png?raw=1)
+
+New design should have: Active toggle on the right, repo + branch name and the status indicator on the left.
