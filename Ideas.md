@@ -42,4 +42,6 @@ FileBrowser shows a tree-view of the folder file structure in the repo. dubble c
 
 Settings have been described before
 
+The icon design should be more Material Design 3desque with a shadow. 
+
 
