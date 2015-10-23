@@ -1,6 +1,9 @@
 New design:  (draft)  universal layout for osx and ios.  
 ![image](https://cloud.githubusercontent.com/assets/11816788/10701516/23557c22-79c4-11e5-9733-1dda5b6aaf19.jpeg)
 
+FileEdit view w/ preview (draft).  
+<img width="1024" alt="image" src="https://cloud.githubusercontent.com/assets/11816788/10702018/3c7d2eae-79c7-11e5-800e-711ff1ea6144.png">
+
 
 Current progress (Early stage):
 
