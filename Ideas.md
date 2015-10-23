@@ -26,3 +26,5 @@ You dont need branch in the list, A name is sufficient since you can just name i
 The ability to assign a 512 x2 .icon to each Repo item from the info view (Think twitter app for osx) This is motivating when you manage alot of libraries. Default Icons for Github bitbucket etc. 
 
 To remove a repo item you use two fingers and slide to the right to reveal delete / active or pause btn / etc buttons. 
+
+The list view should be like this: Item name (to the left) , 2 days ago (to the left, indicating last update) clicking the item should slide the interface to the left (IOS style) to reveal More info and history, this detail view is also updated live so you can scout new updates as they roll in, the app header will have a site map: > Element > Commit > Commit ID > File.txt > etc
