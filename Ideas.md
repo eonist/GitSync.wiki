@@ -19,6 +19,7 @@ Pull down with two fingers to force update all active repo items, rubberband ani
 What if you could view recent repo history by clicking on the repo item and it expanded the list to reveal the 5 last commits, TIME/AUTHER/STATS etc
 and what if you then could expand in further by clicking on the item in the commit history. and see diff log etc. And then contract the item by clicking a - minimize button for each expanded view. Draw this concept tomorrow when the Adonit Dash Pen arrives. 
 
-What if the interface is only revealed on mouse over of one of the items, and stays put when one item is selected
+**Interfaceless** What if the interface is only revealed on mouse over of one of the items, and stays put when one item is selected
 
 You dont need branch in the list, A name is sufficient since you can just name it "Element - Dev" (lists only needs 1 column) which means you dont need collumn descriptions. 
+
