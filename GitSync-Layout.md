@@ -1,3 +1,7 @@
+New design:  (draft)  universal layout for osx and ios.  
+![image](https://cloud.githubusercontent.com/assets/11816788/10701516/23557c22-79c4-11e5-9733-1dda5b6aaf19.jpeg)
+
+
 Current progress (Early stage):
 
 <img width="946" alt="screen shot 2015-10-22 at 15 51 27" src="https://cloud.githubusercontent.com/assets/11816788/10666945/e6babb32-78d4-11e5-88d3-5c814c85a02d.png">
