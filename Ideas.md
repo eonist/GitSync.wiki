@@ -11,3 +11,5 @@ Add a semi artificial inteligence engine named suggested commit message or SCM w
 Try to install a git server on an Raspberry Pi, then use GitSync with it. Ultimate local network collaboration tool for coders,designers and project managers?
 
 An option in the project panel, prefer remote versions. Greate for ipads!
+
+For the ipad version of GitSync: get rid of ICloud and implement libgit2 directly in the code
