@@ -28,3 +28,18 @@ The ability to assign a 512 x2 .icon to each Repo item from the info view (Think
 To remove a repo item you use two fingers and slide to the right to reveal delete / active or pause btn / etc buttons. 
 
 The list view should be like this: Item name (to the left) , 2 days ago (to the left, indicating last update) clicking the item should slide the interface to the left (IOS style) to reveal More info and history, this detail view is also updated live so you can scout new updates as they roll in, the app header will have a site map: > Element > Commit > Commit ID > File.txt > etc
+
+
+Detail view should have a big Icon of the Repo in the top left, then the Name, Branch etc to the left (Editable), commit nrs, pause, status, brodcast checkbox, subscribe checkbox , then a tab view bellow this that has history, stats, graphs, file browser, settings 
+
+History shows a list of commits with comment title, data and auther. click it and another view is slided in from the right with details about this commit. 
+
+Stats is a list of statistical Numbers
+
+Graphs show commit count per week in a NodeGraph (Simple to impliment)
+
+FileBrowser shows a tree-view of the folder file structure in the repo. dubble click to open file etc. 
+
+Settings have been described before
+
+
