@@ -13,3 +13,8 @@ Try to install a git server on an Raspberry Pi, then use GitSync with it. Ultima
 An option in the project panel, prefer remote versions. Greate for ipads!
 
 For the ipad version of GitSync: get rid of ICloud and implement libgit2 directly in the code
+
+Pull down with two fingers to force update all active repo items, rubberband animation
+
+What if you could view recent repo history by clicking on the repo item and it expanded the list to reveal the 5 last commits, TIME/AUTHER/STATS etc
+and what if you then could expand in further by clicking on the item in the commit history. and see diff log etc. And then contract the item by clicking a - minimize button for each expanded view.
