@@ -3,7 +3,7 @@ New design for mac and ipad
 ![image](https://www.dropbox.com/s/rmff0fxoozxjktm/ideas%20-%2018.png?raw=1)
 
 
-New design:  (draft)  universal layout for mac iphone ipad (responsive like).  
+New design:  (draft) iphone    
 ![image](https://cloud.githubusercontent.com/assets/11816788/10701516/23557c22-79c4-11e5-9733-1dda5b6aaf19.jpeg)
 
 FileEdit view w/ preview (draft).  
