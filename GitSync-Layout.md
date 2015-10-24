@@ -1,6 +1,6 @@
 New design for mac nd ipad
 
-![image](https://www.dropbox.com/s/lubfmcf9qu5nnpr/file%2020-08-15%2015%2018%2047.png?raw=1)
+![image](https://www.dropbox.com/s/rmff0fxoozxjktm/ideas%20-%2018.png?raw=1)
 
 
 New design:  (draft)  universal layout for mac iphone ipad (responsive like).  
