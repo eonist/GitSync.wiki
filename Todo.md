@@ -13,7 +13,8 @@
 - [ ] **Make the prefrence window for the app:**
 	- [ ] Interval-text field 60 sec etc
 - [ ] **Generalities:**	
-  	- [ ] When migrating GitSync to an native app, implement libgit2, this way you won't he required to instal git on the computer. 
+   - [ ] Draw the StatusBar icon and its subsequent drop down menu for GitSyncOSX
+  	- [ ] When migrating GitSync to a native app, implement libgit2, this way you won't he required to instal git on the computer. 
 	- [ ] Transfere osx todos from the applescript gitsync
 	- [ ] http://gitsync.io is free to be registered
 	- [ ] Get iPad pro in Nov and do icon doodles in Paper [here](https://github.com/eonist/GitSync/issues/16) 
