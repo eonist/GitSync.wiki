@@ -4,9 +4,9 @@
 	- [ ] try to add data to current selected row
 	- [ ] try to add data to row 2 col id: branch
 	- [ ] add data from repo xml to the table
-	- [ ] this change of cell should be reflected in the xml on "enter text session complete"  
-	- [ ] table changes should be reflected in the repo.xml on app exit
-	- [ ] try to figure out how not to load the default appdelegate win
+	- [ ] ~~this change of cell should be reflected in the xml on "enter text session complete"  ~~
+	- [ ] ~~table changes should be reflected in the repo.xml on app exit~~
+	- [X] try to figure out how not to load the default appdelegate win
 - [ ] **Make the info window:**
 	- [ ] Populate it with Name,remote-repo_url,local-repo-path,branch-name,active-toggleButton - keychain-name
 	- [ ] On window exit, save data to the tableview of the main window
@@ -17,7 +17,7 @@
   	- [ ] When migrating GitSync to a native app, implement libgit2, this way you won't he required to instal git on the computer. 
 	- [ ] Transfere osx todos from the applescript gitsync
 	- [ ] http://gitsync.io is free to be registered
-	- [ ] Get iPad pro in Nov and do icon doodles in Paper [here](https://github.com/eonist/GitSync/issues/16) 
+	- [ ] ~~Get iPad pro in Nov and do icon doodles in Paper~~ [here](https://github.com/eonist/GitSync/issues/16) 
 	- [ ] Research how the hassle.app gets the observer class to listen to changes in folders and their subsequent subfolders (this is imp concerning the osx app)
 	- [ ] Make the website based on the SQLiteEdit project
 	- [ ] Dont forget about the icloud conflict resolve printscreen
