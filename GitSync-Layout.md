@@ -1,4 +1,4 @@
-New design for mac nd ipad
+New design for mac and ipad
 
 ![image](https://www.dropbox.com/s/rmff0fxoozxjktm/ideas%20-%2018.png?raw=1)
 
