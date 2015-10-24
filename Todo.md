@@ -14,6 +14,7 @@
 	- [ ] Interval-text field 60 sec etc
 - [ ] **Generalities:**	
    - [ ] Draw the StatusBar icon and its subsequent drop down menu for GitSyncOSX
+	- [ ] Draw all menues, icons, and views for the OSX interface
   	- [ ] When migrating GitSync to a native app, implement libgit2, this way you won't he required to instal git on the computer. 
 	- [ ] Transfere osx todos from the applescript gitsync
 	- [ ] http://gitsync.io is free to be registered
@@ -24,9 +25,9 @@
 	- [ ] Create a version for the taskbar icon (same basic arrow vector as DockIcon)
 	- [ ] Host a website here: https://pages.github.com use the sqlite edit project to do it
 	- [ ] reg and download evernote, to check out the competition
-	- [ ] write a list of what you can do with gitsync tomorrow
-	- [ ] write a list of what gitsync enables you todo
-	- [ ] Try to add an external lin ref to a playground for easier testing
+	- [ ] ~~write a list of what you can do with gitsync tomorrow~~ 
+	- [X] write a list of what gitsync enables you todo
+	- [ ] Try to add an external lib ref to a playground for easier testing (This seems complicated)
 	- [x] Research if you can create new projects on github from an .app
 	- [x] Read, store and access xml data in swift
 	- [x] Use regexp to check for http prefix (do simple research and make an util for this)
