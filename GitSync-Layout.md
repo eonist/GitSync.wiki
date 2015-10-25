@@ -1,6 +1,6 @@
 Fullscreen:
 
-<img width="971" alt="screen shot 2015-10-24 at 20 04 58" src="https://www.dropbox.com/s/0vux49tjabazk7c/Screen%20Shot%202015-10-25%20at%2017.58.36.png?raw=1">
+<img width="700" alt="screen shot 2015-10-24 at 20 04 58" src="https://www.dropbox.com/s/0vux49tjabazk7c/Screen%20Shot%202015-10-25%20at%2017.58.36.png?raw=1">
 
 
 Idea
