@@ -16,6 +16,7 @@
 - [ ] **Generalities:**	
    - [ ] Draw the StatusBar icon and its subsequent drop down menu for GitSyncOSX
 	- [ ] Draw all menues, icons, and views for the OSX interface
+        - [ ] Draw up the dialog boxes and prompts etc
   	- [ ] When migrating GitSync to a native app, implement libgit2, this way you won't he required to instal git on the computer. 
 	- [ ] Transfere osx todos from the applescript gitsync
 	- [ ] http://gitsync.io is free to be registered
