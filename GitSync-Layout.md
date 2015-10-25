@@ -1,5 +1,5 @@
 Fullscreen:
-![https://www.dropbox.com/s/0vux49tjabazk7c/Screen%20Shot%202015-10-25%20at%2017.58.36.png?raw=1](fullscreen)
+![fs](https://www.dropbox.com/s/0vux49tjabazk7c/Screen%20Shot%202015-10-25%20at%2017.58.36.png?raw=1)
 
 Idea
 ![Idea](https://www.dropbox.com/s/i6gnsdx1qsvj2ox/ideas%20-%2021.png?raw=1)
