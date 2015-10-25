@@ -4,7 +4,7 @@
 	- [ ] try to add data to current selected row
 	- [ ] try to add data to row 2 col id: branch
 	- [ ] add data from repo xml to the table
-	- [ ] ~~this change of cell should be reflected in the xml on "enter text session complete"  ~~
+	- [ ] ~~this change of cell should be reflected in the xml on "enter text session complete"~~  
 	- [ ] ~~table changes should be reflected in the repo.xml on app exit~~
 	- [X] try to figure out how not to load the default appdelegate win
 - [ ] **Make the info window:**
