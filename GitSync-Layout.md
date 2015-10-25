@@ -1,5 +1,3 @@
-Fullscreen:
-
 Idea
 ![Idea](https://www.dropbox.com/s/i6gnsdx1qsvj2ox/ideas%20-%2021.png?raw=1)
 
