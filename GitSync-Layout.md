@@ -1,3 +1,8 @@
+Idea
+
+https://www.dropbox.com/s/zyef6zupb8vhbmw/ideas%20-%2020.png?dl=0
+
+
 **Current progress:**  (now fix the top bar to be white etc)  
 
 <img width="971" alt="screen shot 2015-10-24 at 20 04 58" src="https://cloud.githubusercontent.com/assets/11816788/10711918/9f0e7bf4-7a8a-11e5-9566-c6c1a4b31097.png">
