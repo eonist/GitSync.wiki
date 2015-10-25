@@ -1,3 +1,7 @@
+Idea
+https://www.dropbox.com/s/i6gnsdx1qsvj2ox/ideas%20-%2021.png?raw=0
+
+
 Curent:
 ![current](https://www.dropbox.com/s/3ohwavgztaa6b1i/Screen%20Shot%202015-10-25%20at%2010.19.19.png?raw=1) 
 Idea:  
