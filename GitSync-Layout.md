@@ -1,3 +1,5 @@
+Curent:
+![current](https://www.dropbox.com/s/3ohwavgztaa6b1i/Screen%20Shot%202015-10-25%20at%2010.19.19.png?raw=1) 
 Idea:  
 
 ![idea](https://www.dropbox.com/s/zyef6zupb8vhbmw/ideas%20-%2020.png?raw=1) 
