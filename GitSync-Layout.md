@@ -1,10 +1,10 @@
-Idea
+Idea:  
 
-https://www.dropbox.com/s/zyef6zupb8vhbmw/ideas%20-%2020.png?dl=0
+![idea](https://www.dropbox.com/s/zyef6zupb8vhbmw/ideas%20-%2020.png?raw=1) 
 
-Dialo
+Merge conflict Dialog:  
 
-https://www.dropbox.com/s/w3s1ekcbb4qjluq/ideas%20-%2010.png?dl=0
+![dialog](https://www.dropbox.com/s/w3s1ekcbb4qjluq/ideas%20-%2010.png?raw=1) 
 
 
 **Current progress:**  (now fix the top bar to be white etc)  

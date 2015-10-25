@@ -45,6 +45,6 @@ Settings have been described before
 The icon design should be more Material Design 3desque with a shadow. 
 
 
-**The most important feature** to get right is the one that squashes all the incrimental commits into one defining commit. Say you have been working all day to a dev branch and you want to commit this to the master branch, you need a way to select every commit from when you started to where you are now and then just right click and hit squash and then a prompt is displayed with suggested commit msg and description that you are able to edit your self. 
+**The most important feature** to get right is the one that squashes all the incrimental commits into one defining commit. Say you have been working all day to a dev branch and you want to commit this to the master branch, you need a way to select every commit from when you started to where you are now and then just right click and hit squash and then a prompt is displayed with suggested commit msg and description that you are able to edit your self. If you dont impliment this feature there will simple be too many commits, and repositories may be slow to process, and hard to navigate. 
 
 
