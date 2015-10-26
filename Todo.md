@@ -1,4 +1,4 @@
-- [ ] dev in wireframe ui mode
+- [ ] dev in ~~wireframe~~ block UI mode (solid coloured backgrounds for every UI element)
 - [ ] **Table testing:**:
 	- [ ] try to get the index of current selected row / column
 	- [ ] try to get data from current seleted row / column
