@@ -1,5 +1,8 @@
 - [ ] dev in ~~wireframe~~ block UI mode (solid coloured backgrounds for every UI element)
-- [ ] Strip cocoa down to the core. NO interface, and rebuild it from the ground up.
+  - [ ] Strip cocoa down to the core. NO interface, and rebuild it from the ground up.
+  - [ ] Style an NSButton
+  - [ ] Figure out how to remove focus ring in text box and tableView
+  - [ ] etc
 - [ ] **Table testing:**:
 	- [ ] try to get the index of current selected row / column
 	- [ ] try to get data from current seleted row / column
