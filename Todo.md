@@ -5,6 +5,8 @@
   - [ ] Figure out how to remove focus ring in text box and tableView
   - [ ] Style  a textField
   - [ ] Add GraphicStyle.swift to the lib, ILineStyle,IFillStyle etc after prev model
+  - [ ] Use the Bauhause color scheme to test
+  - [ ] Try to remove the header etc, and replace the close btn etc
 - [ ] **Table testing:**:
 	- [ ] try to get the index of current selected row / column
 	- [ ] try to get data from current seleted row / column
