@@ -1,3 +1,6 @@
+Current: (Stripping down Cocoa to work UI-less)  
+![UI-less](https://www.dropbox.com/s/qok87w4ybqahw7y/Screen%20Shot%202015-10-26%20at%2018.25.27.png?raw=1)
+
 Idea
 ![Idea](https://www.dropbox.com/s/i6gnsdx1qsvj2ox/ideas%20-%2021.png?raw=1)
 
