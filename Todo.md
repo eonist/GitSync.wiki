@@ -1,4 +1,5 @@
 - [ ] dev in ~~wireframe~~ block UI mode (solid coloured backgrounds for every UI element)
+- [ ] Strip cocoa down to the core. NO interface, and rebuild it from the ground up.
 - [ ] **Table testing:**:
 	- [ ] try to get the index of current selected row / column
 	- [ ] try to get data from current seleted row / column
