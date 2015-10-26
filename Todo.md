@@ -1,7 +1,7 @@
 - [ ] dev in ~~wireframe~~ block UI mode (solid coloured backgrounds for every UI element)
   - [ ] Strip cocoa down to the core. NO interface, and rebuild it from the ground up.
   - [X] Style an NSButton
-  - [ ] Try to style different states of the NSButton
+  - [ ] **Try to style different states of the NSButton**
   - [ ] Figure out how to remove focus ring in text box and tableView
   - [ ] Style  a textField
   - [ ] Add GraphicStyle.swift to the lib, ILineStyle,IFillStyle etc after prev model
