@@ -21,6 +21,7 @@
 	- [ ] Interval-text field 60 sec etc
 	- [ ] Draw the prefs win for the app in paper
 - [ ] **Generalities:**	
+   - [ ] Draw the Graph panel in detail in Paper on your ipad. 
    - [ ] Draw the StatusBar icon and its subsequent drop down menu for GitSyncOSX
 	- [ ] Draw all menues, icons, and views for the OSX interface
         - [ ] Draw up the dialog boxes and prompts etc
