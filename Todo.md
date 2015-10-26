@@ -1,6 +1,6 @@
 - [ ] dev in ~~wireframe~~ block UI mode (solid coloured backgrounds for every UI element)
   - [ ] Strip cocoa down to the core. NO interface, and rebuild it from the ground up.
-  - [X] Style an NSButton
+  - [x] Style an NSButton
   - [ ] **Try to style different states of the NSButton**
   - [ ] Figure out how to remove focus ring in text box and tableView
   - [ ] Style  a textField
@@ -15,7 +15,7 @@
 	- [ ] add data from repo xml to the table
 	- [ ] ~~this change of cell should be reflected in the xml on "enter text session complete"~~  
 	- [ ] ~~table changes should be reflected in the repo.xml on app exit~~
-	- [X] try to figure out how not to load the default appdelegate win
+	- [x] try to figure out how not to load the default appdelegate win
 - [ ] **Make the info panel:**
 	- [ ] Populate it with Name,remote-repo_url,local-repo-path,branch-name,active-toggleButton - keychain-name
 	- [ ] On window exit, save data to the tableview of the main window
@@ -38,7 +38,7 @@
 	- [ ] Host a website here: https://pages.github.com use the sqlite edit project to do it
 	- [ ] reg and download evernote, to check out the competition
 	- [ ] ~~write a list of what you can do with gitsync tomorrow~~ 
-	- [X] write a list of what gitsync enables you todo
+	- [x] write a list of what gitsync enables you todo
 	- [ ] Try to add an external lib ref to a playground for easier testing (This seems complicated)
 	- [x] Research if you can create new projects on github from an .app
 	- [x] Read, store and access xml data in swift
