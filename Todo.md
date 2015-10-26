@@ -2,7 +2,8 @@
   - [ ] Strip cocoa down to the core. NO interface, and rebuild it from the ground up.
   - [X] Style an NSButton
   - [ ] Figure out how to remove focus ring in text box and tableView
-  - [ ] etc
+  - [ ] Style  a textField
+  - [ ] Add Style.swift to the lib
 - [ ] **Table testing:**:
 	- [ ] try to get the index of current selected row / column
 	- [ ] try to get data from current seleted row / column
