@@ -3,7 +3,7 @@
   - [X] Style an NSButton
   - [ ] Figure out how to remove focus ring in text box and tableView
   - [ ] Style  a textField
-  - [ ] Add Style.swift to the lib
+  - [ ] Add GraphicStyle.swift to the lib, ILineStyle,IFillStyle etc after prev model
 - [ ] **Table testing:**:
 	- [ ] try to get the index of current selected row / column
 	- [ ] try to get data from current seleted row / column
@@ -13,7 +13,7 @@
 	- [ ] ~~this change of cell should be reflected in the xml on "enter text session complete"~~  
 	- [ ] ~~table changes should be reflected in the repo.xml on app exit~~
 	- [X] try to figure out how not to load the default appdelegate win
-- [ ] **Make the info window:**
+- [ ] **Make the info panel:**
 	- [ ] Populate it with Name,remote-repo_url,local-repo-path,branch-name,active-toggleButton - keychain-name
 	- [ ] On window exit, save data to the tableview of the main window
 - [ ] **Make the prefrence window for the app:**
