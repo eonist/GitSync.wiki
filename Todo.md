@@ -1,3 +1,4 @@
+- [ ] draw the gitsync logo as wireframe for placeholder graphic, and icon for in dev version of gitsync
 - [ ] dev in ~~wireframe~~ block UI mode (solid coloured backgrounds for every UI element)
   - [ ] Strip cocoa down to the core. NO interface, and rebuild it from the ground up.
     - [x] Style an NSButton
