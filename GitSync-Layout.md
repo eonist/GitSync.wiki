@@ -1,3 +1,8 @@
+Working setting up Element for the Cocoa UI in swift: (radial gradient check)
+
+![image](https://www.dropbox.com/s/arg1y1g8s6edpjr/Screen%20Shot%202015-10-29%20at%2018.19.05.png?raw=1) 
+
+
 Current: (Stripping down Cocoa to work UI-less)  
 ![UI-less](https://www.dropbox.com/s/qok87w4ybqahw7y/Screen%20Shot%202015-10-26%20at%2018.25.27.png?raw=1)
 
