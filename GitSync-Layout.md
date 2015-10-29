@@ -23,7 +23,7 @@ Merge conflict Dialog:
 
 
 **New design** (mac and ipad)  
-
+The graph/stats/punchcard/etc panel should slide up from the bottom via a small graph icon ar the bottom right of the UI. 
 
 ![image](https://www.dropbox.com/s/rmff0fxoozxjktm/ideas%20-%2018.png?raw=1)
 
