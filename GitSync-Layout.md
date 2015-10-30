@@ -1,5 +1,5 @@
 Working setting up Element for the Cocoa UI in swift: (radial gradient check)
-
+Hit a bit of a problem, cocoa doesnt support line gradient. Looking into quartz   
 ![image](https://www.dropbox.com/s/arg1y1g8s6edpjr/Screen%20Shot%202015-10-29%20at%2018.19.05.png?raw=1) 
 
 
