@@ -1,4 +1,4 @@
-- [ ] Git on mac mini server: do this tutorial [here](http://blog.lazyhacker.com/2010/04/setting-up-git-for-home-network.html) 
+- [ ] Git on mac mini server: do this tutorial so you can sync "The other porject" [here](http://blog.lazyhacker.com/2010/04/setting-up-git-for-home-network.html) 
 - [ ] draw the gitsync logo as wireframe for placeholder graphic, and icon for in dev version of gitsync
 - [ ] dev in ~~wireframe~~ block UI mode (solid coloured backgrounds for every UI element)
   - [ ] Strip cocoa down to the core. NO interface, and rebuild it from the ground up.
