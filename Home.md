@@ -1,1 +1,1 @@
-Welcome to the GitSyncOSX wiki!
+GitSyncOSX wiki ->
