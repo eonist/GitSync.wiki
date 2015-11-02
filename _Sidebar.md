@@ -3,23 +3,19 @@
 * [[Element Pros And Cons]]
 
 **Progress**
+* [[GitSyncOSX Progress]]
+* [[Todo]]
+* [[Ideas]]
 
-* [[Identity Idea]]
-* [[Feature Ideas]]
-* [[CSSStyleSelectorIdea]]
-
-**Research**
-
-* [[Styling NSButton]]
-* [[Styling NSView]]
-
-**Resources**
+**Assets**
 
 * [[Element Resources]]
+* [[OSX Video]]
+* [[OSX Website]]
+* [[UML]]
 
-**MISC**
+**INFO**
 
-* [[Todo]]
 * [[Comparison Chart]]
 * [[Six Reasons You Will Love GitSync]]
 * [[Ten-Things-GitSync-Can-Do-Today]]
