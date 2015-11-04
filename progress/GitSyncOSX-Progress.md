@@ -1,4 +1,4 @@
-Progress will now continue in the Element project. since GitSync is dependent on Element.  
+Progress will now continue in the [Element project](https://github.com/eonist/Element/wiki/Element-Progress) . since GitSync is dependent on Element.  
 
 
 
