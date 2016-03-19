@@ -6,3 +6,9 @@ http://stackoverflow.com/questions/35058010/run-more-then-one-terminal-commands-
 
 Seems to access the user folder:   (Also has cool path parsers). 
 http://stackoverflow.com/questions/28072818/osx-swift-pass-path-with-space-as-argument-to-shell-script-called-by-nstask
+
+Decode string. 
+http://stackoverflow.com/questions/28310589/decode-a-string-in-swift
+
+Encode string:  
+http://dubinski.org/wpis/utf8-string-encoding/
