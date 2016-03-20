@@ -73,7 +73,8 @@ http://dubinski.org/wpis/utf8-string-encoding/
 
 - [x] Try to see if you can get `git status` to work
 - [ ] create the merge-conflict-resolution-dialog as a ListView
-- [ ] setup the application with icons and views etc. Drop the translucency at first
+- [ ] setup the application with icons and views etc. (Drop the translucency at first)
 - [ ] create the repo list view first. adding and removing should work (store to xml)
+- [ ] 
 
 
