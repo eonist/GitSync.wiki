@@ -17,7 +17,7 @@ Add/remove repos
 - Repo name, Repo date of commit, Commit title, Commit description - excerpt
 
 ### Repo
-The TopBar should have: add,remove,search,settings
+The TopBar should have: add,remove,search,~~settings~~
 
 **Repo list item:**  
 - Repo name - branch
@@ -71,7 +71,7 @@ http://dubinski.org/wpis/utf8-string-encoding/
 
 
 - [x] Try to see if you can get `git status` to work
-- [ ] setup the application with icons and views etc. (Drop the translucency at first)
+- [x] setup the application with icons and views etc. (Drop the translucency at first)
 - [ ] create the repo list view first. adding and removing should work (store to xml)
 - [ ] create the merge-conflict-resolution-dialog as a ListView
 - [ ] create the repo details view. With a save button that saves to xml
