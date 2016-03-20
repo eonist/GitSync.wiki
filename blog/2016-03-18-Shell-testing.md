@@ -1,10 +1,11 @@
 ## Feature brainstorming:
 
+Activity (incoming/outgoing)
 incoming (all incoming) 
 outgoing (all outgoing)
 Repos (list view)
 Statistics (all repos)
-Settings 
+Settings (app settings)
 
 **UI**  
 Pull to sync
@@ -75,6 +76,6 @@ http://dubinski.org/wpis/utf8-string-encoding/
 - [ ] create the merge-conflict-resolution-dialog as a ListView
 - [ ] setup the application with icons and views etc. (Drop the translucency at first)
 - [ ] create the repo list view first. adding and removing should work (store to xml)
+- [ ] create the repo details view. With a save button that saves to xml
 - [ ] 
-
 
