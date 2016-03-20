@@ -32,13 +32,15 @@ repo-details, repo-commits, add&del-graph, commit-graph , commit-punchcard
 
 **Repo-Details-View**  
 This view should have everything the repo list item has and full description. And quick options like:
-- Repo-name:String
-- repo-URL:String
-- local-path:String
-- branch-name:String
-- Broadcast:Bool 
-- Subscribe:Bool
-- 
+- repo-name:String = "Element"
+- repo-URL:String = "https://github.com/eonist/Element"
+- local-path:String = "~/Desktop/test"
+- branch-name:String = "master"
+- Broadcast:Bool = true
+- Subscribe:Bool = true
+- Auto-sync:Bool = true
+- Auto-sync-interval:Int = 30sec
+- ~~Auto-sync-file-change:Bool~~ (not yet)
 
 ### Statistics (across all projects)
 add&del-graph, commit-graph , commit-punchcard
