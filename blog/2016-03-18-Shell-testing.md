@@ -12,10 +12,10 @@ Statistics (all repos)
 Settings (app settings)
 
 **UI**  
-Pull to sync
-Search
-Advance search
-Add/remove repos
+- Pull to sync  
+- Search  
+- Advance search  
+- Add/remove repos  
 
 ### Incoming / Outgoing
 - Repo name, Repo date of commit, Commit title, Commit description - excerpt
