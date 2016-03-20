@@ -14,17 +14,15 @@ Advance search
 Add/remove repos
 
 ### Incoming / Outgoing
-- Uses the repo list items
-- and repo
+- Repo name, Repo date of commit, Commit title, Commit description - excerpt
 
 ### Repo
 The TopBar should have: add,remove,search,settings
 
 **Repo list item:**  
 - Repo name - branch
-- Repo date of commit
-- Commit title
-- Commit description - excerpt
+- Repo branch-name
+- Repo URL
 
 When you click a repo list item, you should be taken to a detail view of this item. Which slides in from the right.
 
@@ -77,5 +75,5 @@ http://dubinski.org/wpis/utf8-string-encoding/
 - [ ] setup the application with icons and views etc. (Drop the translucency at first)
 - [ ] create the repo list view first. adding and removing should work (store to xml)
 - [ ] create the repo details view. With a save button that saves to xml
-- [ ] 
+- [ ] create the activity view. 
 
