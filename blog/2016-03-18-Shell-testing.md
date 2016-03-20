@@ -27,12 +27,18 @@ The TopBar should have: add,remove,search,settings
 
 When you click a repo list item, you should be taken to a detail view of this item. Which slides in from the right.
 
-**RepoItemView**  
-This view should have everything the repo list item has and full description. 
+### Repo-item-view:
+repo-details, repo-commits, add&del-graph, commit-graph , commit-punchcard
+
+**Repo-Details-View**  
+This view should have everything the repo list item has and full description. And quick options like:
+- branch-name:String
+- Broadcast:Bool 
+- receive:Bool
 
 
 ### Statistics (across all projects)
-repo-details, repo-commits, add&del-graph, commit-graph , commit-punchcard
+add&del-graph, commit-graph , commit-punchcard
 
 ### Settings
 - global auto sync interval (30sec)
