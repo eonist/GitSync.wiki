@@ -1,3 +1,6 @@
+
+<img width="334" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-03-20 at 15.34.03.png">
+
 ## Feature brainstorming:
 
 Activity (incoming/outgoing)
