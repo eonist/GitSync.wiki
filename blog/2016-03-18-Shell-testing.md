@@ -4,7 +4,7 @@ incoming (all incoming)
 outgoing (all outgoing)
 Repos (list view)
 Statistics (all repos)
-Settings (optional if its needed)
+Settings 
 
 **UI**  
 Pull to sync
@@ -32,6 +32,11 @@ This view should have everything the repo list item has and full description.
 
 
 ### Statistics
+code add&del graph/commit graph/commit punchcard
+
+### Settings
+- global auto sync interval (30sec)
+- global auto sync file change
 
 
 
