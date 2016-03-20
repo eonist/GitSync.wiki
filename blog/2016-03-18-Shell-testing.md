@@ -32,7 +32,7 @@ This view should have everything the repo list item has and full description.
 
 
 ### Statistics (across all projects)
-add&del-graph, commit-graph , commit-punchcard
+repo-details, repo-commits, add&del-graph, commit-graph , commit-punchcard
 
 ### Settings
 - global auto sync interval (30sec)
