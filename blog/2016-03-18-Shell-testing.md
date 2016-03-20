@@ -52,6 +52,7 @@ add&del-graph, commit-graph , commit-punchcard
 
 
 
+## Resources:
 
 Shell cmds outside bundle.  
 http://stackoverflow.com/questions/29514738/get-terminal-output-after-a-command-swift?lq=1
@@ -69,6 +70,9 @@ Encode string:
 http://dubinski.org/wpis/utf8-string-encoding/
 
 
-Testing the shell calls. 
-
 - [x] Try to see if you can get `git status` to work
+- [ ] create the merge-conflict-resolution-dialog as a ListView
+- [ ] setup the application with icons and views etc. Drop the translucency at first
+- [ ] create the repo list view first. Add remove 
+
+
