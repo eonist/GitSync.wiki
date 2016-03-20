@@ -75,5 +75,5 @@ http://dubinski.org/wpis/utf8-string-encoding/
 - [ ] setup the application with icons and views etc. (Drop the translucency at first)
 - [ ] create the repo list view first. adding and removing should work (store to xml)
 - [ ] create the repo details view. With a save button that saves to xml
-- [ ] create the activity view. 
+- [ ] create the activity view. Each item should have commit title, commit desc, repo name, and date of commit
 
