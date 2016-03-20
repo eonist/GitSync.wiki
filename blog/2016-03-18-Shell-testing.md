@@ -4,7 +4,7 @@ incoming (all incoming)
 outgoing (all outgoing)
 Repos (list view)
 Statistics (all repos)
-Settings
+Settings (optional if its needed)
 
 **UI**  
 Pull to sync
