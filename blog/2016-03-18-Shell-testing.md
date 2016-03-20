@@ -31,7 +31,7 @@ When you click a repo list item, you should be taken to a detail view of this it
 This view should have everything the repo list item has and full description. 
 
 
-### Statistics
+### Statistics (across all projects)
 add&del-graph, commit-graph , commit-punchcard
 
 ### Settings
