@@ -1,3 +1,58 @@
+## Feature brainstorming:
+
+incoming (all incoming) 
+outgoing (all outgoing)
+Repos (list view)
+Statistics (all repos)
+Settings
+
+**UI**  
+Pull to sync
+Search
+Advance search
+Add/remove repos
+
+### Incoming / Outgoing
+- Uses the repo list items
+- and repo
+
+### Repo
+The TopBar should have: add,remove,search,settings
+
+**Repo list item:**  
+- Repo name - branch
+- Repo date of commit
+- Commit title
+- Commit description - excerpt
+
+When you click a repo list item, you should be taken to a detail view of this item. Which slides in from the right.
+
+**RepoItemView**  
+This view should have everything the repo list item has and full description. 
+
+
+### Statistics
+
+
+
+
+
+Shell cmds outside bundle.  
+http://stackoverflow.com/questions/29514738/get-terminal-output-after-a-command-swift?lq=1
+
+This has a custom location path, could work:  
+http://stackoverflow.com/questions/35058010/run-more-then-one-terminal-commands-with-nstask?lq=1
+
+Seems to access the user folder:   (Also has cool path parsers). 
+http://stackoverflow.com/questions/28072818/osx-swift-pass-path-with-space-as-argument-to-shell-script-called-by-nstask
+
+Decode string. 
+http://stackoverflow.com/questions/28310589/decode-a-string-in-swift
+
+Encode string:  
+http://dubinski.org/wpis/utf8-string-encoding/
+
+
 Testing the shell calls. 
 
-- [ ] Try to see if you can get `git status` to work
+- [x] Try to see if you can get `git status` to work
