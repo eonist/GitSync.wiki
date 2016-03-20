@@ -28,7 +28,7 @@ The TopBar should have: add,remove,search,settings
 When you click a repo list item, you should be taken to a detail view of this item. Which slides in from the right.
 
 ### Repo-item-view:
-repo-details, repo-commits, add&del-graph, commit-graph , commit-punchcard
+repo-details, repo-commits, file-tree-list, commit-graph , commit-punchcard, add&del-graph, 
 
 **Repo-Details-View**  
 This view should have everything the repo list item has and full description. And quick options like:
@@ -40,6 +40,7 @@ This view should have everything the repo list item has and full description. An
 - Subscribe:Bool = true
 - Auto-sync:Bool = true
 - Auto-sync-interval:Int = 30sec
+- delete this repo (cmd+del)
 - ~~Auto-sync-file-change:Bool~~ (not yet)
 
 ### Statistics (across all projects)
@@ -73,6 +74,6 @@ http://dubinski.org/wpis/utf8-string-encoding/
 - [x] Try to see if you can get `git status` to work
 - [ ] create the merge-conflict-resolution-dialog as a ListView
 - [ ] setup the application with icons and views etc. Drop the translucency at first
-- [ ] create the repo list view first. Add remove 
+- [ ] create the repo list view first. adding and removing should work (store to xml)
 
 
