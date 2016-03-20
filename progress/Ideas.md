@@ -1,6 +1,6 @@
 New tagline for GitSyncOSX: "Make git effortless and fun" or just the old "Automates routine git tasks"
 
-Contemplate including a twitter connection to GitSync (Eonist completed 112 Commits today see more stats here) And then there is a link to a stats page. 112 Commits to 4 projects. 210 Lines were added, 44Lines were deleted. 964 characters were added, Or 2.4x A4 pages of text were added etc (visualize this). Then include charts etc. And then host the site somewhere. and add this feature as a Pro feature. GitSync standalone will remain free.
+~~Contemplate including a twitter connection to GitSync~~ (Eonist completed 112 Commits today see more stats here) And then there is a link to a stats page. 112 Commits to 4 projects. 210 Lines were added, 44Lines were deleted. 964 characters were added, Or 2.4x A4 pages of text were added etc (visualize this). Then include charts etc. And then host the site somewhere. and add this feature as a Pro feature. GitSync standalone will remain free.
 
 Implement folder syncing. only sync part of a git repo (idea needs research)
 
@@ -14,7 +14,7 @@ Try to install a git server on an Raspberry Pi, then use GitSync with it. Ultima
 
 An option in the project panel, prefer remote versions. Greate for ipads!
 
-For the ipad version of GitSync: get rid of ICloud and implement libgit2 directly in the code
+For the ipad version of GitSync: get rid of ICloud and implement **libgit2** directly in the code
 
 Pull down with two fingers to force update all active repo items, rubberband animation
 
