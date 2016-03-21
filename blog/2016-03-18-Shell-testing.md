@@ -43,7 +43,7 @@ This view should have everything the repo list item has and full description. An
 - Subscribe:Bool = true
 - Auto-sync:Bool = true
 - Auto-sync-interval:Int = 30sec
-- delete this repo (cmd+del)
+- ~~delete this repo (cmd+del)~~ Delete via right click in repoList, or by swipe
 - ~~Auto-sync-file-change:Bool~~ (not yet)
 
 ### Statistics (across all projects)
