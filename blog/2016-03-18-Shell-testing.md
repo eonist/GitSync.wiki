@@ -1,11 +1,8 @@
-
+<img width="334" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-03-21 at 14.05.39.png">
+RepoItemListView
 
 <img width="334" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-03-21 at 08.24.43.png">
 RepoItemDetailView  
-
-<img width="334" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-03-20 at 16.19.20.png">
-RepoItemListView
-
 
 ## Feature brainstorming:
 
