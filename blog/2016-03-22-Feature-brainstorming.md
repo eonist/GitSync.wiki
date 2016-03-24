@@ -7,8 +7,8 @@ RepoItemDetailView
 ## Feature brainstorming:
 
 Activity (incoming/outgoing)
-incoming (all incoming) 
-outgoing (all outgoing)
+~~incoming~~ (all incoming) 
+~~outgoing~~ (all outgoing)
 Repos (list view)
 Statistics (all repos)
 Settings (app settings)
