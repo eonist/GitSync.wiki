@@ -1,3 +1,5 @@
+Some shell research <!--more--> 
+
 ## Resources:
 
 Shell CMD's outside bundle.  
