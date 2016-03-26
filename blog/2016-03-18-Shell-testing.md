@@ -1,6 +1,6 @@
 ## Resources:
 
-Shell cmds outside bundle.  
+Shell CMD's outside bundle.  
 http://stackoverflow.com/questions/29514738/get-terminal-output-after-a-command-swift?lq=1
 
 This has a custom location path, could work:  
