@@ -1,3 +1,5 @@
+App brainstorming<!--more--> 
+
 <img width="334" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-03-21 at 14.05.39.png">
 RepoItemListView
 
