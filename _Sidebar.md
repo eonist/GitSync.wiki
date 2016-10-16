@@ -1,12 +1,5 @@
-**Progress**
-* [[GitSyncOSX Progress]]
-* [[Ideas]]
-
 **Assets**
 
-* [[GitSyncOSX Resources]]
-* [[OSX Video]]
-* [[OSX Website]]
 * [[UML]]
 
 **INFO**
