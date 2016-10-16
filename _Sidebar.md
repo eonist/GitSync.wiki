@@ -1,6 +1,5 @@
 **Progress**
 * [[GitSyncOSX Progress]]
-* [[Todo]]
 * [[Ideas]]
 
 **Assets**
