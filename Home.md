@@ -1,10 +1,10 @@
-<img width="200" alt="img" src="https://rawgit.com/stylekit/img/master/gitsync_logo_2016_blue.svg">
+<img width="300" alt="img" src="https://rawgit.com/stylekit/img/master/gitsync_logo_2016_blue.svg">
 
 ## Progress:
 
 **2017-04-07**
 - CommitGraph v2 is now complete (zoom,slide,snap)
-- Navigation now uses an Enum system
+- Navigation now uses a nested Enum system
 
 **2017-03-11**  
 - CommitList is now ElasticSlidableScrollableFast
